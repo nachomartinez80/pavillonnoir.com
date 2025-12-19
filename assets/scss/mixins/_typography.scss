@@ -1,0 +1,464 @@
+@import '../variables/fonts';
+@import './responsive.scss';
+
+@mixin h1 {
+  font-family: $NoeDisplayMedium;
+  font-size: 5rem;
+  line-height: 5rem;
+  letter-spacing: -2.43px;
+
+  // @include responsive('k4') {
+  //   font-size: calc(5rem * 0.85);
+  //   line-height: calc(5rem * 0.85);
+  // }
+
+  // @include responsive('fullhd') {
+  //   font-size: calc(5rem * 0.82);
+  //   line-height: calc(5rem * 0.82);
+  // }
+
+  @include responsive('lgscreen') {
+    font-size: calc(5rem * 0.8);
+    line-height: calc(5rem * 0.8);
+  }
+
+  @include responsive('widescreen') {
+    font-size: calc(5rem * 0.75);
+    line-height: calc(5rem * 0.75);
+  }
+
+  @include responsive('desktop') {
+    font-size: calc(5rem * 0.64);
+    line-height: calc(5rem * 0.64);
+  }
+
+  @include responsive('tablet') {
+    font-size: calc(4rem * 0.64);
+    line-height: calc(4rem * 0.64);
+  }
+
+  @include responsive('phone') {
+    font-size: 2.25rem;
+    line-height: 2.625rem;
+    letter-spacing: 0;
+  }
+}
+
+@mixin h2 {
+  font-family: $NoeDisplayMedium;
+  font-size: 3.75rem;
+  line-height: 3.75rem;
+  letter-spacing: -0.05rem;
+
+  // @include responsive('k4') {
+  //   font-size: calc(3.75rem * 0.85);
+  //   line-height: calc(3.75rem * 0.85);
+  // }
+
+  // @include responsive('fullhd') {
+  //   font-size: calc(3.75rem * 0.82);
+  //   line-height: calc(3.75rem * 0.82);
+  // }
+
+  @include responsive('lgscreen') {
+    font-size: calc(3.75rem * 0.8);
+    line-height: calc(3.75rem * 0.8);
+  }
+
+  @include responsive('widescreen') {
+    font-size: calc(3.75rem * 0.75);
+    line-height: calc(3.75rem * 0.75);
+  }
+
+  @include responsive('desktop') {
+    font-size: calc(3.75rem * 0.64);
+    line-height: calc(3.75rem * 0.64);
+  }
+
+  @include responsive('phone') {
+    font-size: 2.25rem;
+    line-height: 2.625rem;
+    letter-spacing: 0;
+  }
+}
+
+@mixin h3 {
+  font-size: 2.25rem;
+  line-height: 2.625rem;
+  letter-spacing: 0;
+  font-family: $NoeDisplayMedium;
+
+  // @include responsive('k4') {
+  //   font-size: calc(2.25rem * 0.85);
+  //   line-height: calc(2.625rem * 0.85);
+  // }
+
+  // @include responsive('fullhd') {
+  //   font-size: calc(2.25rem * 0.82);
+  //   line-height: calc(2.625rem * 0.82);
+  // }
+
+  @include responsive('lgscreen') {
+    font-size: calc(2.25rem * 0.8);
+    line-height: calc(2.625rem * 0.8);
+  }
+
+  @include responsive('widescreen') {
+    font-size: calc(2.25rem * 0.75);
+    line-height: calc(2.625rem * 0.75);
+  }
+
+  @include responsive('desktop') {
+    font-size: calc(2.25rem * 0.64);
+    line-height: calc(2.625rem * 0.64);
+  }
+
+  @include responsive('phone') {
+    font-size: 1.5rem;
+    line-height: 1.75rem;
+  }
+}
+
+@mixin body {
+  font-family: $IBMPlexMono;
+  font-size: 1.125rem;
+  line-height: 1.5rem;
+  letter-spacing: 0.8px;
+
+  // @include responsive('k4') {
+  //   font-size: calc(1.125rem * 0.85);
+  //   line-height: calc(1.5rem * 0.85);
+  // }
+
+  // @include responsive('fullhd') {
+  //   font-size: calc(1.125rem * 0.82);
+  //   line-height: calc(1.5rem * 0.82);
+  // }
+
+  @include responsive('lgscreen') {
+    font-size: calc(1.125rem * 0.8);
+    line-height: calc(1.5rem * 0.8);
+  }
+
+  @include responsive('widescreen') {
+    font-size: calc(1.125rem * 0.75);
+    line-height: calc(1.5rem * 0.75);
+  }
+
+  @include responsive('desktop') {
+    font-size: calc(1.125rem * 0.64);
+    line-height: calc(1.5rem * 0.64);
+  }
+
+  @include responsive('phone') {
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+  }
+}
+
+@mixin caption {
+  font-family: $IBMPlexMono;
+  font-size: 14px;
+  line-height: 25px;
+  letter-spacing: 0.35px;
+
+  // @include responsive('k4') {
+  //   font-size: calc(0.875rem * 0.85);
+  //   line-height: calc(1.3125rem * 0.85);
+  // }
+
+  // @include responsive('fullhd') {
+  //   font-size: calc(0.875rem * 0.82);
+  //   line-height: calc(1.3125rem * 0.82);
+  // }
+
+  @include responsive('lgscreen') {
+    font-size: calc(0.875rem * 0.8);
+    line-height: calc(1.3125rem * 0.8);
+  }
+
+  @include responsive('widescreen') {
+    font-size: calc(0.875rem * 0.75);
+    line-height: calc(1.3125rem * 0.75);
+  }
+
+  @include responsive('desktop') {
+    font-size: calc(0.875rem * 0.64);
+    line-height: calc(1.3125rem * 0.64);
+  }
+
+  @include responsive('phone') {
+    font-size: 0.75rem;
+    line-height: 1rem;
+  }
+}
+
+@mixin footer {
+  font-family: $IBMPlexMono;
+  font-size: 0.875rem;
+  line-height: 1.3125rem;
+  letter-spacing: 0;
+
+  // @include responsive('k4') {
+  //   font-size: calc(0.875rem * 0.85);
+  //   line-height: calc(1.3125rem * 0.85);
+  // }
+
+  // @include responsive('fullhd') {
+  //   font-size: calc(0.875rem * 0.82);
+  //   line-height: calc(1.3125rem * 0.82);
+  // }
+
+  @include responsive('lgscreen') {
+    font-size: calc(0.875rem * 0.8);
+    line-height: calc(1.3125rem * 0.8);
+  }
+
+  @include responsive('widescreen') {
+    font-size: calc(0.875rem * 0.75);
+    line-height: calc(1.3125rem * 0.75);
+  }
+
+  @include responsive('desktop') {
+    font-size: calc(0.875rem * 0.64);
+    line-height: calc(1.3125rem * 0.64);
+  }
+
+  @include responsive('phone') {
+    font-size: 0.75rem;
+    // font-size: 14px;
+    line-height: 1.3125rem;
+  }
+}
+
+@mixin footer-caption {
+  font-family: $IBMPlexMono;
+  font-size: 0.875rem;
+  line-height: 1.125rem;
+  letter-spacing: 2px;
+
+  // @include responsive('k4') {
+  //   font-size: calc(0.875rem * 0.85);
+  //   line-height: calc(1.125rem * 0.85);
+  // }
+
+  // @include responsive('fullhd') {
+  //   font-size: calc(0.875rem * 0.82);
+  //   line-height: calc(1.125rem * 0.82);
+  // }
+
+  @include responsive('lgscreen') {
+    font-size: calc(0.875rem * 0.8);
+    line-height: calc(1.125rem * 0.8);
+  }
+
+  @include responsive('widescreen') {
+    font-size: calc(0.875rem * 0.75);
+    line-height: calc(1.125rem * 0.75);
+  }
+
+  @include responsive('desktop') {
+    font-size: calc(0.875rem * 0.64);
+    line-height: calc(1.125rem * 0.64);
+  }
+
+  @include responsive('phone') {
+    font-size: 0.75rem;
+    line-height: 1.125rem;
+  }
+}
+
+@mixin nav {
+  font-family: $NoeDisplayMedium;
+  font-size: 1.125rem;
+  line-height: 1.5rem;
+  letter-spacing: 0.18px;
+
+  // @include responsive('k4') {
+  //   font-size: calc(1.125rem * 0.85);
+  //   line-height: calc(1.5rem * 0.85);
+  // }
+
+  // @include responsive('fullhd') {
+  //   font-size: calc(1.125rem * 0.82);
+  //   line-height: calc(1.5rem * 0.82);
+  // }
+
+  @include responsive('lgscreen') {
+    font-size: calc(1.125rem * 0.8);
+    line-height: calc(1.5rem * 0.8);
+  }
+
+  @include responsive('widescreen') {
+    font-size: calc(1.125rem * 0.75);
+    line-height: calc(1.5rem * 0.75);
+  }
+
+  @include responsive('desktop') {
+    font-size: calc(1.125rem * 0.64);
+    line-height: calc(1.5rem * 0.64);
+  }
+
+  @include responsive('phone') {
+    font-size: 1rem;
+    line-height: 1.5rem;
+  }
+}
+
+@mixin link {
+  font-family: $IBMPlexMono;
+  font-size: 1.125rem;
+  line-height: 1.5rem;
+  letter-spacing: 0.0112rem;
+  text-transform: capitalize;
+  text-decoration: none;
+  color: $primary;
+
+  &:hover {
+    text-decoration: underline;
+  }
+
+  // @include responsive('k4') {
+  //   font-size: calc(1.125rem * 0.85);
+  //   line-height: calc(1.5rem * 0.85);
+  // }
+
+  // @include responsive('fullhd') {
+  //   font-size: calc(1.125rem * 0.82);
+  //   line-height: calc(1.5rem * 0.82);
+  // }
+
+  @include responsive('lgscreen') {
+    font-size: calc(1.125rem * 0.8);
+    line-height: calc(1.5rem * 0.8);
+  }
+
+  @include responsive('widescreen') {
+    font-size: calc(1.125rem * 0.75);
+    line-height: calc(1.5rem * 0.75);
+  }
+
+  @include responsive('desktop') {
+    font-size: calc(1.125rem * 0.64);
+    line-height: calc(1.5rem * 0.64);
+  }
+
+  @include responsive('phone') {
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+  }
+}
+
+@mixin job-content {
+  font-family: $IBMPlexMono;
+  font-size: 1rem;
+  line-height: 1.33.75rem;
+  letter-spacing: 2px;
+  font-weight: normal;
+
+  // @include responsive('k4') {
+  //   font-size: calc(1rem * 0.85);
+  //   line-height: calc(1.33rem * 0.85);
+  // }
+
+  // @include responsive('fullhd') {
+  //   font-size: calc(1rem * 0.82);
+  //   line-height: calc(1.33rem * 0.82);
+  // }
+
+  @include responsive('lgscreen') {
+    font-size: calc(1rem * 0.8);
+    line-height: calc(1.33rem * 0.8);
+  }
+
+  @include responsive('widescreen') {
+    font-size: calc(1rem * 0.75);
+    line-height: calc(1.33rem * 0.75);
+  }
+
+  @include responsive('desktop') {
+    font-size: calc(1rem * 0.64);
+    line-height: calc(1.33rem * 0.64);
+  }
+
+  @include responsive('phone') {
+    font-size: 0.83rem;
+    line-height: 1.33rem;
+    letter-spacing: 0;
+  }
+}
+
+@mixin menuItem {
+  font-family: $NoeDisplayMedium;
+  font-size: 3rem;
+  line-height: 3.25rem;
+  letter-spacing: 0;
+
+  // @include responsive('k4') {
+  //   font-size: 3.5rem;
+  //   // font-size: calc(3rem * 0.85);
+  //   // line-height: calc(3.25rem * 0.85);
+  // }
+
+  // @include responsive('fullhd') {
+  //   font-size: calc(3rem * 0.82);
+  //   line-height: calc(3.25rem * 0.82);
+  // }
+
+  @include responsive('lgscreen') {
+    font-size: calc(3rem * 0.8);
+    line-height: calc(3.25rem * 0.8);
+  }
+
+  @include responsive('widescreen') {
+    font-size: calc(3rem * 0.75);
+    line-height: calc(3.25rem * 0.75);
+  }
+
+  @include responsive('desktop') {
+    font-size: calc(3rem * 0.64);
+    line-height: calc(3.25rem * 0.64);
+  }
+
+  @include responsive('phone') {
+    font-size: 2.25rem;
+    line-height: 2.625rem;
+  }
+}
+
+@mixin description {
+  font-family: $NoeDisplayMedium;
+  font-size: 3.75rem;
+  line-height: 4.125rem;
+  letter-spacing: -0.0375rem;
+
+  // @include responsive('k4') {
+  //   font-size: calc(3.75rem * 0.85);
+  //   line-height: calc(4.125rem * 0.85);
+  // }
+
+  // @include responsive('fullhd') {
+  //   font-size: calc(3.75rem * 0.82);
+  //   line-height: calc(4.125rem * 0.82);
+  // }
+
+  @include responsive('lgscreen') {
+    font-size: calc(3.75rem * 0.8);
+    line-height: calc(4.125rem * 0.8);
+  }
+
+  @include responsive('widescreen') {
+    font-size: calc(3.75rem * 0.75);
+    line-height: calc(4.125rem * 0.75);
+  }
+
+  @include responsive('desktop') {
+    font-size: calc(3.75rem * 0.64);
+    line-height: calc(4.125rem * 0.64);
+  }
+
+  @include responsive('phone') {
+    font-size: 2.25rem;
+    line-height: 2.625rem;
+  }
+}

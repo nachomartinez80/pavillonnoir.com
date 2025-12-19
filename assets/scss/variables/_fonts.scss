@@ -1,0 +1,113 @@
+@font-face {
+  font-family: 'Noe Display Medium';
+  font-style: normal;
+  font-weight: normal;
+  font-display: swap;
+  src: url('~assets/fonts/NoeDisplay-Medium.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'Noe Display Regular';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url('~assets/fonts/NoeDisplay-regular.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'Noe Display Bold';
+  font-style: normal;
+  font-weight: normal;
+  font-display: swap;
+  src: url('~assets/fonts/NoeDisplay-Bold.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-display: swap;
+  src: url('~assets/fonts/IBMPlexMono-Regular.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'IBM Plex Mono Bold';
+  font-style: normal;
+  font-weight: normal;
+  font-display: swap;
+  src: url('~assets/fonts/IBMPlexMono-Bold.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'IBM Plex Mono SemiBold';
+  font-style: normal;
+  font-weight: normal;
+  font-display: swap;
+  src: url('~assets/fonts/IBMPlexMono-SemiBold.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'Lao Sangman MN';
+  font-style: normal;
+  font-weight: normal;
+  font-display: swap;
+  src: url('~assets/fonts/LaoSangamMN.eot');
+  src: url('~assets/fonts/LaoSangamMN.eot?#iefix') format('embedded-opentype'),
+    url('~assets/fonts/LaoSangamMN.woff2') format('woff2'),
+    url('~assets/fonts/LaoSangamMN.woff') format('woff');
+}
+
+@font-face {
+  font-family: 'HelveticaNeue Thin';
+  font-style: normal;
+  font-weight: 100;
+  font-display: swap;
+  src: url('~assets/fonts/HelveticaNeue-Thin.eot');
+  src: url('~assets/fonts/HelveticaNeue-Thin.eot?#iefix')
+      format('embedded-opentype'),
+    url('~assets/fonts/HelveticaNeue-Thin.woff2') format('woff2'),
+    url('~assets/fonts/HelveticaNeue-Thin.woff') format('woff');
+}
+
+@font-face {
+  font-family: 'HelveticaNeue Medium';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('~assets/fonts/HelveticaNeue-Medium.eot');
+  src: url('~assets/fonts/HelveticaNeue-Medium.eot?#iefix')
+      format('embedded-opentype'),
+    url('~assets/fonts/HelveticaNeue-Medium.woff2') format('woff2'),
+    url('~assets/fonts/HelveticaNeue-Medium.woff') format('woff');
+}
+
+@font-face {
+  font-family: 'HelveticaNeue Bold';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('~assets/fonts/HelveticaNeue-Bold.eot');
+  src: url('~assets/fonts/HelveticaNeue-Bold.eot?#iefix')
+      format('embedded-opentype'),
+    url('~assets/fonts/HelveticaNeue-Bold.woff2') format('woff2'),
+    url('~assets/fonts/HelveticaNeue-Bold.woff') format('woff');
+}
+
+@font-face {
+  font-family: 'HelveticaNeue Regular';
+  font-style: normal;
+  font-weight: normal;
+  font-display: swap;
+  src: url('~assets/fonts/HelveticaNeue-Regular.ttf');
+}
+
+$NoeDisplayMedium: 'Noe Display Medium', sans-serif;
+$NoeDisplayBold: 'Noe Display Medium', sans-serif;
+$IBMPlexMono: 'IBM Plex Mono';
+$IBMPlexMonoBold: 'IBM Plex Mono Bold';
+$IBMPlexMonoSemiBold: 'IBM Plex Mono SemiBold';
+$LaoSangamMN: 'LaoSangamMN', sans-serif;
+$HelveticaRegular: 'HelveticaNeue Regular', sans-serif;
+$HelveticaThin: 'HelveticaNeue Thin', sans-serif;
+$HelveticaBold: 'HelveticaNeue Bold', sans-serif;
+$HelveticaMedium: 'HelveticaNeue Medium', sans-serif;
+$NoeRegular: 'Noe Display Regular', sans-serif;

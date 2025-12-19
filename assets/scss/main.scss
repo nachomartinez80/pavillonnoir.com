@@ -1,0 +1,196 @@
+@import 'variables/colors';
+@import 'variables/global';
+@import 'mixins/typography';
+@import 'mixins/responsive';
+@import 'mixins/marge';
+
+* {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+
+  video {
+    width: 100%;
+    object-fit: cover !important;
+    min-height: 100%;
+  }
+}
+
+ul,
+li {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+}
+
+p {
+  margin-bottom: 0 !important;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+.page-enter-active,
+.page-leave-active {
+  transition: opacity 0.3s;
+}
+
+.page-enter,
+.page-leave-to {
+  opacity: 0;
+}
+
+.nuxt-link-exact-active {
+  text-decoration: underline;
+}
+
+.d-none {
+  transition: all 0.5s ease-in-out;
+}
+
+.boxed-large-large {
+  @include marge('boxed', 'large', 'large');
+}
+
+.boxed-large-small {
+  @include marge('boxed', 'large', 'small');
+}
+
+.boxed-small-large {
+  @include marge('boxed', 'small', 'large');
+}
+
+.boxed-small-small {
+  @include marge('boxed', 'small', 'small');
+}
+
+.fullwidth-large-large {
+  @include marge('fullwidth', 'large', 'large');
+}
+
+.fullwidth-large-small {
+  @include marge('fullwidth', 'large', 'small');
+}
+
+.fullwidth-small-large {
+  @include marge('fullwidth', 'small', 'large');
+}
+
+.fullwidth-small-small {
+  @include marge('fullwidth', 'small', 'small');
+}
+
+.sticky {
+  position: sticky;
+  position: -webkit-sticky;
+  top: 0;
+  z-index: 4;
+  align-self: flex-start;
+}
+
+.embed-responsive {
+  height: 100vh !important;
+}
+
+.dekstop {
+  @include responsive('phone') {
+    display: none !important;
+  }
+}
+
+.mobile {
+  @media (min-width: 770px) {
+    display: none !important;
+  }
+}
+
+* {
+  max-width: 100% !important;
+}
+
+.content-block-space {
+  margin-left: 5.625rem;
+  margin-right: 5.625rem;
+
+  // @include responsive('lgscreen') {
+  //   margin-left: calc(5.625rem * 0.80);
+  //   margin-right: calc(5.625rem * 0.80);
+  // }
+
+  @include responsive('widescreen') {
+    margin-left: calc(5.625rem * 0.75);
+    margin-right: calc(5.625rem * 0.75);
+  }
+
+  @include responsive('desktop') {
+    margin-left: calc(5.625rem * 0.64);
+    margin-right: calc(5.625rem * 0.64);
+  }
+
+  @include responsive('tablet') {
+    margin-left: calc(5.625rem * 0.51);
+    margin-right: calc(5.625rem * 0.51);
+  }
+
+  @include responsive('phone') {
+    margin-left: unset;
+    margin-right: unset;
+    // margin-left: 2rem;
+    // margin-right: 2rem;
+  }
+}
+
+.displayOrNotMenu {
+  display: block;
+}
+
+.removeNotMenu {
+  display: none;
+}
+
+.displayFooter {
+  display: block;
+}
+
+.removeFooter {
+  display: none;
+}
+
+.flickity-viewport-image {
+  height: 866px !important;
+  // max-width: 100%;
+  // overflow: scroll;
+
+  @include responsive('phone') {
+    height: 450px !important;
+  }
+}
+
+.h3_text {
+  @include h3;
+}
+
+@import '../../node_modules/vue-ssr-carousel/index.css';
+
+@media only screen and (max-width: 768px) {
+  .paysage-paysage {
+    display: none !important;
+  }
+}
+
+.btn-play {
+  cursor: pointer !important;
+}

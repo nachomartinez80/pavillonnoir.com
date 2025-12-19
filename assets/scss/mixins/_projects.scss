@@ -1,0 +1,210 @@
+@mixin projects() {
+  .cardlist {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-column-gap: $gap;
+
+    .left-side {
+      display: flex;
+      flex-direction: column;
+      row-gap: 150px;
+
+      .project-list-left {
+        @include responsive('k4') {
+          padding-top: 50px;
+          margin-top: unset;
+        }
+
+        /* @include responsive('k4') {
+              padding-top: 50px;
+              margin-top: 10px;
+            } */
+        @include responsive('tablet') {
+          padding-top: 50px;
+        }
+
+        @include responsive('widescreen') {
+          padding-top: 0px;
+          margin-top: 0px;
+        }
+
+        /* position: relative;
+            z-index: 87;
+            background: white; */
+      }
+
+      .project-title {
+        padding-left: 5.625rem;
+        margin-bottom: 7.375rem;
+
+        @include responsive('phone') {
+        }
+
+        .title {
+          @include h1;
+          color: $primary;
+
+          .cursor {
+            cursor: pointer;
+          }
+        }
+
+        .link {
+          @include link;
+          text-decoration: underline;
+          transition: all 0.3s ease;
+          cursor: pointer;
+
+          @include responsive('phone') {
+            /* margin-bottom: -2rem !important; */
+          }
+
+          &:hover {
+            text-decoration: underline !important;
+
+            .cursor {
+              cursor: pointer;
+            }
+          }
+        }
+      }
+    }
+
+    .right-side {
+      display: flex;
+      flex-direction: column;
+      row-gap: 150px;
+      overflow-y: hidden !important;
+      overflow-x: hidden !important;
+    }
+
+    @include responsive('widescreen') {
+      .left-side {
+        /* row-gap: calc(150px * 0.75); */
+
+        .project-title {
+          padding-left: calc(5.625rem * 0.75);
+          margin-bottom: calc(7.375rem * 0.75);
+
+          &__container {
+            /* position: fixed; */
+          }
+        }
+      }
+
+      .right-side {
+        /* grid-gap: calc(150px * 0.75); */
+      }
+    }
+
+    @include responsive('desktop') {
+      .left-side {
+        row-gap: calc(150px * 0.64);
+
+        .project-title {
+          padding-left: calc(5.625rem * 0.64);
+          margin-bottom: calc(7.375rem * 0.8);
+
+          &__container {
+            /* position: fixed; */
+          }
+        }
+      }
+    }
+
+    @include responsive('k4') {
+      .left-side {
+        row-gap: calc(150px * 0.64);
+
+        .project-title {
+          /* padding-left: calc(5.625rem * 0.64); */
+          margin-bottom: calc(7.375rem * 0.8);
+
+          &__container {
+            /* position: fixed; */
+          }
+        }
+      }
+    }
+
+    @include responsive('tablet') {
+      row-gap: calc(150px * 0.51);
+
+      .left-side {
+        .project-title {
+          padding-left: calc(5.625rem * 0.51);
+          /* padding-left: calc(4.625rem * 0.64); */
+        }
+      }
+    }
+
+    @include responsive('phone') {
+      grid-template-columns: 1fr;
+      grid-gap: unset;
+
+      .left-side {
+        row-gap: 60px;
+        margin-top: 8.625rem;
+
+        .project-title {
+          padding-left: 1.5625rem;
+          margin-bottom: 0;
+
+          &__container {
+            position: relative;
+            z-index: 88;
+          }
+        }
+
+        .card-item {
+          padding-bottom: 2rem !important;
+        }
+      }
+
+      .right-side {
+        grid-gap: 40px;
+      }
+    }
+
+    // .project-title-fixed {
+    //   opacity: 1 !important;
+    // }
+  }
+
+  .title-big {
+    /* @include responsive('k4') {
+          display: block;
+        }
+        @include responsive('tablet') {
+          display: block;
+        }
+        
+        @include responsive('widescreen') {
+          display: block;
+        }
+        @include responsive('desktop') {
+          display: block;
+        } */
+    @include responsive('phone') {
+      display: none !important;
+    }
+  }
+
+  .title-little {
+    /* @include responsive('k4') {
+          display: none !important;
+        }
+          @include responsive('desktop') {
+            display: none !important;
+          }
+        @include responsive('tablet') {
+          display: none !important;
+        }
+        @include responsive('widescreen') {
+          display: none !important;
+        } */
+    @include responsive('phone') {
+      display: block !important;
+    }
+  }
+}
